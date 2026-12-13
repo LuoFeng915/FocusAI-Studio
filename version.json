@@ -1,0 +1,12 @@
+{
+  "name": "FocusAI Studio",
+  "version": "1.0.0",
+  "platform": "Windows x64",
+  "installer": "FocusAI_Setup.exe",
+  "features": [
+    "Native DirectX WPF LM Studio / Strata-Style Installer",
+    "Built-in Vulkan Local Engine Support",
+    "Desktop & Start Menu Shortcuts",
+    "Dedicated WPF Uninstaller with Model & Memory Preservation"
+  ]
+}
